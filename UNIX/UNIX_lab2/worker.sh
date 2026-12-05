@@ -55,4 +55,7 @@ do
     echo "Deleted: $filename"
 
     counter=$((counter + 1))
+
+    sleep 1
+
 done
