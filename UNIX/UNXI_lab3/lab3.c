@@ -21,8 +21,7 @@ size_t file_count = 0;
 
 
 void add_file(const char *path) {
-    File *temp = realloc(files, (file_count + 1) * sizeof(File));
-
+    File *temp = (File *)realloc(files, (file_count + 1) * sizeof(File));
     if (temp == NULL) {
         perror("realloc");
         exit(1);
